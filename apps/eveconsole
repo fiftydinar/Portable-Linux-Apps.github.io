@@ -5,5 +5,5 @@
 # SCREENSHOTS: /contribute_ss.webp /contribute_ss.webp
 # SITES: https://github.com/kernoeve/eveconsole
 # KIND: AppImage
-# SIZE: 184064504
-# REQUIRES: *asound2 *ggml-base-whisper *ggml-cpu-whisper *ggml-vulkan-whisper *ggml-whisper *gomp1 *jack *lttng-ust *vulkan1 Host_Libraries
+# SIZE: 194660856
+# REQUIRES: *asound2 *ggml-base-whisper1 *ggml-cpu-whisper1 *ggml-vulkan-whisper1 *ggml-whisper1 *gomp1 *jack *lttng-ust *vulkan1 Host_Libraries
